@@ -1,0 +1,19 @@
+*.txt
+*.sh
+env*
+.env
+*.env
+.env.*
+*modules*.json
+venv/
+.venv/
+*.partial_*
+db info/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.next/
+.DS_Store
+Thumbs.db
